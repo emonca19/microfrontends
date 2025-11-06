@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Mi primer microfrontend</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <header-info></header-info>
+  <main class="container">
+    <content-info></content-info>
+    <content2-info></content2-info>
+  </main>
+  <footer-info></footer-info>
+
+  <script type="module">
+    import './components/header-info.js';
+    import './components/content-info.js';
+    import './components/content2-info.js';
+    import './components/footer-info.js';
+    console.log('Módulos de componentes cargados');
+  </script>
+</body>
+</html>
